@@ -27,3 +27,23 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# IDEA 编辑器缓存文件
+.idea/
+*.iml
+compiler.xml
+modules.xml
+workspace.xml
+MarsCodeWorkspaceAppSet.*
+misc.xml
+target/
+
+# 编译生成的exe程序
+*.exe
+
+# 系统自动生成文件
+.DS_Store
+Thumbs.db
+
+# 日志、临时文件
+*.log
+*.tmp
